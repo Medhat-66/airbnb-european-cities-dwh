@@ -131,3 +131,6 @@ py -3.12 other_scripts/eda_queries/quick_eda.py
   and existing numeric features, motivating the planned scraping phase for
   additional features such as amenities, number of reviews, host type,
   detailed rating, availability, and cleaning/service fees.
+=======
+# airbnb-european-cities-dwh
+>>>>>>> b1035596d242fe06b411cae00832a9bd4e9885a0
